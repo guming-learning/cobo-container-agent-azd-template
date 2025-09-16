@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+.env.*
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# azd
+.azure/
+
+# Visual Studio Code
+.vscode/
+
+# Distribution / build
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
